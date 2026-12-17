@@ -1,0 +1,1 @@
+{"columns": ["age", "sum_insured", "premium", "previous_claims", "days_to_report", "claim_amount", "gender_Male", "city_Chennai", "city_Delhi", "city_Hyderabad", "city_Mumbai", "city_Trichy", "policy_type_Home", "policy_type_Life", "policy_type_Motor", "claim_to_sum_ratio", "claim_to_premium_ratio"], "threshold": 0.4}
