@@ -79,8 +79,8 @@ The Random Forest feature importance agrees: previous claims, days to report and
 
 | | |
 |---|---|
-| ![EDA](screenshots/eda_charts.png) | ![Correlation](screenshots/correlation_heatmap.png) |
-| ![Confusion matrix](screenshots/confusion_matrix.png) | ![Feature importance](screenshots/feature_importance.png) |
+| ![EDA](eda__charts.png) | ![Correlation](correlation_heatmap.png) |
+| ![Confusion matrix](confusion_matrix.png) | ![Feature importance](feature_importance.png) |
 
 ## 🖥️ Streamlit App
 Enter claim details (age, gender, city, policy type, sum insured, premium, claim amount, previous claims, days to report) and get:
